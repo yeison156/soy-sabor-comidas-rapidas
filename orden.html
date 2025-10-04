@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tu Orden - Hamburguesas BBQ</title>
+    <link rel="stylesheet" href="orden.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="nav-container">
+                <a href="index.html" class="logo">
+                    <img src="logo.png" alt="Logo" class="logo-img">
+                </a>
+                <div class="nav-links">
+                    <a href="index.html">Inicio</a>
+                    <a href="#" class="active">Tu Orden</a>
+                    <a href="#" id="btnDomicilio">Domicilios</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="orden-section">
+            <h1>Arma Tu Orden</h1>
+            <p class="subtitle">Selecciona tus productos favoritos</p>
+
+            <div class="productos-grid">
+
+                <!-- Hamburguesa BBQ -->
+                <div class="producto-card">
+                    <div class="producto-image">
+                        <img src="https://www.shutterstock.com/image-photo/fresh-burger-sesame-bun-beef-600nw-2433921539.jpg" alt="Hamburguesa BBQ">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Hamburguesa BBQ</h3>
+                        <p class="descripcion">Salsa BBQ artesanal, pollo apanado, carne de búfalo, cebolla caramelizada, tomate, lechuga</p>
+                        <div class="producto-footer">
+                            <span class="precio">$15.000</span>
+                            <button class="btn-agregar" onclick="agregarProducto('Hamburguesa BBQ', 15000)">
+                                <span class="plus">+</span> Agregar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hamburguesa Clásica -->
+                <div class="producto-card">
+                    <div class="producto-image">
+                        <img src="https://www.shutterstock.com/image-photo/craft-beef-burger-french-fries-600nw-581788279.jpg" alt="Hamburguesa Clásica">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Hamburguesa Clásica</h3>
+                        <p class="descripcion">Carne, lechuga, tomate, cebolla roja salsas especiales,queso mozzarella,papa frita</p>
+                        <div class="producto-footer">
+                            <span class="precio">$12.000</span>
+                            <button class="btn-agregar" onclick="agregarProducto('Hamburguesa Clásica', 12000)">
+                                <span class="plus">+</span> Agregar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hamburguesa Especial -->
+                <div class="producto-card">
+                    <div class="producto-image">
+                        <img src="https://img.freepik.com/foto-gratis/deliciosa-hamburguesa-estudio_23-2151846495.jpg" alt="Hamburguesa Especial">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Hamburguesa Especial</h3>
+                        <p class="descripcion">Pan con ajonjolí, doble carne, tocino, doble queso, tomate y lechuga</p>
+                        <div class="producto-footer">
+                            <span class="precio">$18.000</span>
+                            <button class="btn-agregar" onclick="agregarProducto('Hamburguesa Especial', 18000)">
+                                <span class="plus">+</span> Agregar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Papas Fritas -->
+                <div class="producto-card">
+                    <div class="producto-image">
+                        <img src="https://png.pngtree.com/thumb_back/fh260/background/20230527/pngtree-basket-of-french-fries-on-brown-wood-with-black-background-image_2651807.jpg" alt="Papas Fritas">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Papas Fritas</h3>
+                        <p class="descripcion">Crujientes papas doradas con sal marina</p>
+                        <div class="producto-footer">
+                            <span class="precio">$10.000</span>
+                            <button class="btn-agregar" onclick="agregarProducto('Papas Fritas', 10000)">
+                                <span class="plus">+</span> Agregar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bebidas -->
+                <div class="producto-card">
+                    <div class="producto-image">
+                        <img src="https://www.shutterstock.com/image-photo/colorful-fresh-pressed-fruit-green-260nw-395904373.jpg" alt="Bebidas">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Bebidas</h3>
+                        <p class="descripcion">jugos naturales variados</p>
+                        <div class="producto-footer">
+                            <span class="precio">$6.000</span>
+                            <button class="btn-agregar" onclick="agregarProducto('Bebidas', 6000)">
+                                <span class="plus">+</span> Agregar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Aros de Cebolla -->
+                <div class="producto-card">
+                    <div class="producto-image">
+                        <img src="https://cdn.pixabay.com/photo/2014/01/17/09/06/onion-rings-246824_640.jpg" alt="Aros de Cebolla">
+                    </div>
+                    <div class="producto-info">
+                        <h3>Aros de Cebolla</h3>
+                        <p class="descripcion">Aros crujientes con salsa especial</p>
+                        <div class="producto-footer">
+                            <span class="precio">$10.000</span>
+                            <button class="btn-agregar" onclick="agregarProducto('Aros de Cebolla', 10000)">
+                                <span class="plus">+</span> Agregar
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Carrito flotante -->
+        <div class="carrito-flotante" id="carritoFlotante">
+            <div class="carrito-header">
+                <h3>Tu Orden</h3>
+                <span class="items-count" id="itemsCount">0 items</span>
+            </div>
+            <div class="carrito-items" id="carritoItems">
+                <p class="carrito-vacio">No hay productos aún</p>
+            </div>
+            <div class="carrito-total">
+                <span>Total:</span>
+                <span class="total-precio" id="totalPrecio">$0</span>
+            </div>
+            <button class="btn-finalizar" onclick="finalizarOrden()">Finalizar Orden</button>
+        </div>
+    </main>
+    <!-- Modal Domicilio -->
+    <div id="modalDomicilio" class="modal-domicilio">
+        <div class="modal-content-domicilio">
+            <span class="close-domicilio" id="closeDomicilio">&times;</span>
+            <h2>Domicilio</h2>
+            <form>
+                <input type="text" placeholder="Dirección" class="input-direccion" required>
+                <input type="tel" placeholder="Teléfono" class="input-telefono" required>
+                <button type="submit" class="btn-continuar">Continuar</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="orden.js"></script>
+</body>
+</html>
